@@ -1,6 +1,6 @@
 # Daily Spend Privacy Policy
 
-*Last updated: REPLACE WITH DATE OF PUBLICATION*
+*Last updated: 5/28/26*
 
 Daily Spend is a personal-finance app that helps you log and analyze your spending. We take your privacy seriously and have built the app to collect as little data as possible.
 
